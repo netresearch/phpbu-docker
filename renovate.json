@@ -1,7 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "github>netresearch/renovate-config",
+    "github>lufox-digital/renovate-config",
     "docker:enableMajor",
     ":pinAllExceptPeerDependencies",
     ":semanticCommits",
@@ -59,7 +59,7 @@
         "github-actions"
       ],
       "matchPackagePatterns": [
-        "^netresearch/"
+        "^(netresearch|lufox-digital)/"
       ],
       "pinDigests": false
     },

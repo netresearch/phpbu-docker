@@ -7,7 +7,7 @@ variable "REGISTRY" {
 }
 
 variable "REPO" {
-  default = "netresearch/phpbu-docker"
+  default = "lufox-digital/phpbu-docker"
 }
 
 # phpbu version from composer.lock

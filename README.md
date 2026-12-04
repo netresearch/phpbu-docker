@@ -18,10 +18,10 @@ Production-ready Docker image for [phpbu](https://github.com/sebastianfeldmann/p
 
 ```bash
 # Minimal (recommended for most use cases)
-docker pull ghcr.io/netresearch/phpbu-docker:latest
+docker pull ghcr.io/lufox-digital/phpbu-docker:latest
 
 # Full (when you need cloud sync adapters)
-docker pull ghcr.io/netresearch/phpbu-docker:full
+docker pull ghcr.io/lufox-digital/phpbu-docker:full
 ```
 
 ## Features
@@ -47,18 +47,18 @@ docker pull ghcr.io/netresearch/phpbu-docker:full
 
 ```bash
 # Pull the image
-docker pull ghcr.io/netresearch/phpbu-docker:latest
+docker pull ghcr.io/lufox-digital/phpbu-docker:latest
 
 # Verify signature (optional but recommended)
-cosign verify ghcr.io/netresearch/phpbu-docker:latest \
-  --certificate-identity-regexp "https://github.com/netresearch/phpbu-docker" \
+cosign verify ghcr.io/lufox-digital/phpbu-docker:latest \
+  --certificate-identity-regexp "https://github.com/lufox-digital/phpbu-docker" \
   --certificate-oidc-issuer "https://token.actions.githubusercontent.com"
 
 # Run a backup
 docker run --rm \
   -v ./backup.json:/config/backup.json:ro \
   -v ./backups:/backups \
-  ghcr.io/netresearch/phpbu-docker:latest \
+  ghcr.io/lufox-digital/phpbu-docker:latest \
   --configuration=/config/backup.json
 ```
 
@@ -131,7 +131,7 @@ docker run --rm \
   -v ./backup.json:/config/backup.json:ro \
   -v ./backups:/backups \
   --network myapp_network \
-  ghcr.io/netresearch/phpbu-docker:latest \
+  ghcr.io/lufox-digital/phpbu-docker:latest \
   --configuration=/config/backup.json
 ```
 
@@ -140,7 +140,7 @@ docker run --rm \
 ```yaml
 services:
   phpbu:
-    image: ghcr.io/netresearch/phpbu-docker:latest
+    image: ghcr.io/lufox-digital/phpbu-docker:latest
     volumes:
       - ./config:/config:ro
       - ./backups:/backups
@@ -192,7 +192,7 @@ Or use Ofelia scheduler:
 ```yaml
 services:
   scheduler:
-    image: ghcr.io/netresearch/ofelia:latest
+    image: ghcr.io/lufox-digital/ofelia:latest
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock:ro
     labels:
@@ -213,7 +213,7 @@ services:
 > in a derived Dockerfile instead:
 >
 > ```dockerfile
-> FROM ghcr.io/netresearch/phpbu-docker:latest
+> FROM ghcr.io/lufox-digital/phpbu-docker:latest
 > RUN printf 'date.timezone = Europe/Berlin\n' > /usr/local/etc/php/conf.d/tz.ini
 > ```
 
@@ -343,18 +343,18 @@ docker compose run --rm phpbu --simulate --configuration=/config/backup.json
 
 ```bash
 # Verify signature
-cosign verify ghcr.io/netresearch/phpbu-docker:latest \
-  --certificate-identity-regexp "https://github.com/netresearch/phpbu-docker" \
+cosign verify ghcr.io/lufox-digital/phpbu-docker:latest \
+  --certificate-identity-regexp "https://github.com/lufox-digital/phpbu-docker" \
   --certificate-oidc-issuer "https://token.actions.githubusercontent.com"
 
 # Download SBOM (in-image BuildKit attestation, one document per platform)
-docker buildx imagetools inspect ghcr.io/netresearch/phpbu-docker:latest \
+docker buildx imagetools inspect ghcr.io/lufox-digital/phpbu-docker:latest \
   --format '{{ json .SBOM }}' > sbom.json
 
 # Verify provenance
-cosign verify-attestation ghcr.io/netresearch/phpbu-docker:latest \
+cosign verify-attestation ghcr.io/lufox-digital/phpbu-docker:latest \
   --type slsaprovenance \
-  --certificate-identity-regexp "https://github.com/netresearch/phpbu-docker" \
+  --certificate-identity-regexp "https://github.com/lufox-digital/phpbu-docker" \
   --certificate-oidc-issuer "https://token.actions.githubusercontent.com"
 ```
 
@@ -438,5 +438,5 @@ phpbu itself is created by [Sebastian Feldmann](https://github.com/sebastianfeld
 ## Links
 
 - [phpbu on GitHub](https://github.com/sebastianfeldmann/phpbu)
-- [Container Registry](https://ghcr.io/netresearch/phpbu-docker)
+- [Container Registry](https://ghcr.io/lufox-digital/phpbu-docker)
 - [Security Scorecard](https://securityscorecards.dev/viewer/?uri=github.com/netresearch/phpbu-docker)

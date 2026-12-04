@@ -33,7 +33,7 @@ jobs:
   # container-structure test live in test.yml; Dockerfile lint and the
   # bake-graph validation live in lint.yml.
   build:
-    uses: netresearch/.github/.github/workflows/build-container-bake.yml@main
+    uses: lufox-digital/.github/.github/workflows/build-container-bake.yml@main
     permissions:
       contents: read
       packages: write
@@ -138,7 +138,7 @@ jobs:
     name: Publish image release
     needs: release-plan
     if: needs.release-plan.outputs.release == 'true'
-    uses: netresearch/.github/.github/workflows/gh-release-image.yml@main
+    uses: lufox-digital/.github/.github/workflows/gh-release-image.yml@main
     permissions:
       contents: write
     with:

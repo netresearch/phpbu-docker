@@ -67,12 +67,12 @@ This project implements the following security practices:
 
 ```bash
 # Verify image signature
-cosign verify ghcr.io/netresearch/phpbu-docker:latest \
-  --certificate-identity-regexp "https://github.com/netresearch/phpbu-docker" \
+cosign verify ghcr.io/lufox-digital/phpbu-docker:latest \
+  --certificate-identity-regexp "https://github.com/lufox-digital/phpbu-docker" \
   --certificate-oidc-issuer "https://token.actions.githubusercontent.com"
 
 # Download and verify SBOM
-cosign download sbom ghcr.io/netresearch/phpbu-docker:latest > sbom.spdx.json
+cosign download sbom ghcr.io/lufox-digital/phpbu-docker:latest > sbom.spdx.json
 ```
 
 ## Security Contact

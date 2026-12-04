@@ -2,9 +2,9 @@
 # These owners will be requested for review on PRs
 
 # Default owners for everything
-* @netresearch/devops
+* @lufox-digital/devops
 
 # Security-sensitive files
-SECURITY.md @netresearch/security
-Dockerfile @netresearch/devops @netresearch/security
-.github/workflows/ @netresearch/devops
+SECURITY.md @lufox-digital/security
+Dockerfile @lufox-digital/devops @lufox-digital/security
+.github/workflows/ @lufox-digital/devops

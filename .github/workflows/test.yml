@@ -135,7 +135,7 @@ jobs:
   # mode with a fixture config) that's outside the reusable's structure-test
   # scope.
   structure-test:
-    uses: netresearch/.github/.github/workflows/smoke-test-container.yml@main
+    uses: lufox-digital/.github/.github/workflows/smoke-test-container.yml@main
     permissions:
       contents: read
     with:

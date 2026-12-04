@@ -29,12 +29,12 @@ exit 0
 STUB
 chmod +x "$WORK/bin/gh"
 
-TAGS="ghcr.io/netresearch/phpbu-docker:6.0.33
-ghcr.io/netresearch/phpbu-docker:6.0.33-abc1234
-ghcr.io/netresearch/phpbu-docker:6.0.33-2026-11-22
-ghcr.io/netresearch/phpbu-docker:6.0.33-full
-ghcr.io/netresearch/phpbu-docker:6.0.33-full-abc1234
-ghcr.io/netresearch/phpbu-docker:latest"
+TAGS="ghcr.io/lufox-digital/phpbu-docker:6.0.33
+ghcr.io/lufox-digital/phpbu-docker:6.0.33-abc1234
+ghcr.io/lufox-digital/phpbu-docker:6.0.33-2026-11-22
+ghcr.io/lufox-digital/phpbu-docker:6.0.33-full
+ghcr.io/lufox-digital/phpbu-docker:6.0.33-full-abc1234
+ghcr.io/lufox-digital/phpbu-docker:latest"
 
 pass=0
 fail=0
@@ -103,7 +103,7 @@ new_repo title
 expect title true v1.0.0 "title=v1.0.0 — phpbu 6.0.33, PHP 8.6.0"
 
 new_repo pinned
-expect pinned true v1.0.0 "docker pull ghcr.io/netresearch/phpbu-docker@sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+expect pinned true v1.0.0 "docker pull ghcr.io/lufox-digital/phpbu-docker@sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
 
 new_repo pull-labels
 expect pull-labels true v1.0.0 "# full: all sync adapters"

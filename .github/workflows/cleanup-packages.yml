@@ -26,7 +26,7 @@ permissions: {}
 
 jobs:
   cleanup:
-    uses: netresearch/.github/.github/workflows/ghcr-retention.yml@main
+    uses: lufox-digital/.github/.github/workflows/ghcr-retention.yml@main
     with:
       package-name: phpbu-docker
     permissions:

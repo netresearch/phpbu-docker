@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Netresearch DTT GmbH
+# Copyright (c) 2026 Lufox Digital GmbH
 #
 # End-to-end test of the SFTP sync in the full image: phpbu backs up a
 # directory and uploads the archive to a throwaway SFTP server, and the test

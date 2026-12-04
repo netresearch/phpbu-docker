@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Netresearch DTT GmbH
+# Copyright (c) 2026 Lufox Digital GmbH
 #
 # Tests for .github/scripts/plan-release.sh. Each case builds a throwaway git
 # repository, runs the planner with a stub gh and a fixed PHP version, and

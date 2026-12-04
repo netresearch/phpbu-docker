@@ -6,11 +6,11 @@
     "authors": [
         {
             "name": "Tobias Hein",
-            "email": "tobias.hein@netresearch.de"
+            "email": "tobias.hein@lufox.de"
         },
         {
             "name": "Norman Golatka",
-            "email": "norman.golatka@netresearch.de"
+            "email": "norman.golatka@lufox.de"
         }
     ],
     "require": {

@@ -4,5 +4,5 @@ contact_links:
     url: https://github.com/sebastianfeldmann/phpbu
     about: phpbu source, documentation and issue tracker
   - name: Security Vulnerability
-    url: https://github.com/netresearch/phpbu-docker/security/advisories/new
+    url: https://github.com/lufox-digital/phpbu-docker/security/advisories/new
     about: Report security vulnerabilities privately via GitHub Security Advisories

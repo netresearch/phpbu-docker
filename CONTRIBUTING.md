@@ -13,7 +13,7 @@ Thank you for your interest in contributing to phpbu-docker!
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/netresearch/phpbu-docker.git
+   git clone https://github.com/lufox-digital/phpbu-docker.git
    cd phpbu-docker
    ```
 
@@ -191,9 +191,9 @@ Releases are automated via GitHub Actions:
 
 ## Getting Help
 
-- **Issues**: [GitHub Issues](https://github.com/netresearch/phpbu-docker/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/netresearch/phpbu-docker/discussions)
-- **Security**: [GitHub Security Advisories](https://github.com/netresearch/phpbu-docker/security/advisories/new)
+- **Issues**: [GitHub Issues](https://github.com/lufox-digital/phpbu-docker/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/lufox-digital/phpbu-docker/discussions)
+- **Security**: [GitHub Security Advisories](https://github.com/lufox-digital/phpbu-docker/security/advisories/new)
 
 ## License
 

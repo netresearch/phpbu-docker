@@ -11,7 +11,7 @@ We take security vulnerabilities seriously. If you discover a security issue in 
 ### How to Report
 
 1. **Do NOT** create a public GitHub issue for security vulnerabilities
-2. Use [GitHub Security Advisories](https://github.com/netresearch/phpbu-docker/security/advisories/new) to report privately
+2. Use [GitHub Security Advisories](https://github.com/lufox-digital/phpbu-docker/security/advisories/new) to report privately
 3. Include as much detail as possible:
    - Description of the vulnerability
    - Steps to reproduce
@@ -77,4 +77,4 @@ cosign download sbom ghcr.io/lufox-digital/phpbu-docker:latest > sbom.spdx.json
 
 ## Security Contact
 
-Report vulnerabilities via [GitHub Security Advisories](https://github.com/netresearch/phpbu-docker/security/advisories/new).
+Report vulnerabilities via [GitHub Security Advisories](https://github.com/lufox-digital/phpbu-docker/security/advisories/new).

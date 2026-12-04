@@ -5,7 +5,7 @@ name: phpbu
 
 services:
   phpbu:
-    image: ghcr.io/lufox-digital/phpbu-docker:latest
+    image: ghcr.io/netresearch/phpbu-docker:latest
     build:
       context: .
       dockerfile: Dockerfile

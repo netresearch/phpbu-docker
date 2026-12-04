@@ -18,10 +18,10 @@ Production-ready Docker image for [phpbu](https://github.com/sebastianfeldmann/p
 
 ```bash
 # Minimal (recommended for most use cases)
-docker pull ghcr.io/lufox-digital/phpbu-docker:latest
+docker pull ghcr.io/netresearch/phpbu-docker:latest
 
 # Full (when you need cloud sync adapters)
-docker pull ghcr.io/lufox-digital/phpbu-docker:full
+docker pull ghcr.io/netresearch/phpbu-docker:full
 ```
 
 ## Features
@@ -47,7 +47,7 @@ docker pull ghcr.io/lufox-digital/phpbu-docker:full
 
 ```bash
 # Pull the image
-docker pull ghcr.io/lufox-digital/phpbu-docker:latest
+docker pull ghcr.io/netresearch/phpbu-docker:latest
 
 # Verify signature (optional but recommended)
 cosign verify ghcr.io/lufox-digital/phpbu-docker:latest \
@@ -58,7 +58,7 @@ cosign verify ghcr.io/lufox-digital/phpbu-docker:latest \
 docker run --rm \
   -v ./backup.json:/config/backup.json:ro \
   -v ./backups:/backups \
-  ghcr.io/lufox-digital/phpbu-docker:latest \
+  ghcr.io/netresearch/phpbu-docker:latest \
   --configuration=/config/backup.json
 ```
 
@@ -131,7 +131,7 @@ docker run --rm \
   -v ./backup.json:/config/backup.json:ro \
   -v ./backups:/backups \
   --network myapp_network \
-  ghcr.io/lufox-digital/phpbu-docker:latest \
+  ghcr.io/netresearch/phpbu-docker:latest \
   --configuration=/config/backup.json
 ```
 
@@ -140,7 +140,7 @@ docker run --rm \
 ```yaml
 services:
   phpbu:
-    image: ghcr.io/lufox-digital/phpbu-docker:latest
+    image: ghcr.io/netresearch/phpbu-docker:latest
     volumes:
       - ./config:/config:ro
       - ./backups:/backups
@@ -192,7 +192,7 @@ Or use Ofelia scheduler:
 ```yaml
 services:
   scheduler:
-    image: ghcr.io/lufox-digital/ofelia:latest
+    image: ghcr.io/netresearch/ofelia:latest
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock:ro
     labels:
@@ -213,7 +213,7 @@ services:
 > in a derived Dockerfile instead:
 >
 > ```dockerfile
-> FROM ghcr.io/lufox-digital/phpbu-docker:latest
+> FROM ghcr.io/netresearch/phpbu-docker:latest
 > RUN printf 'date.timezone = Europe/Berlin\n' > /usr/local/etc/php/conf.d/tz.ini
 > ```
 
@@ -438,5 +438,5 @@ phpbu itself is created by [Sebastian Feldmann](https://github.com/sebastianfeld
 ## Links
 
 - [phpbu on GitHub](https://github.com/sebastianfeldmann/phpbu)
-- [Container Registry](https://ghcr.io/lufox-digital/phpbu-docker)
+- [Container Registry](https://ghcr.io/netresearch/phpbu-docker)
 - [Security Scorecard](https://securityscorecards.dev/viewer/?uri=github.com/netresearch/phpbu-docker)

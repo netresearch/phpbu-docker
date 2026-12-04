@@ -1,8 +1,8 @@
 # phpbu Docker
 
-[![Build Status](https://github.com/netresearch/phpbu-docker/actions/workflows/build.yml/badge.svg)](https://github.com/netresearch/phpbu-docker/actions/workflows/build.yml)
-[![Container Tests](https://github.com/netresearch/phpbu-docker/actions/workflows/test.yml/badge.svg)](https://github.com/netresearch/phpbu-docker/actions/workflows/test.yml)
-[![CI](https://github.com/netresearch/phpbu-docker/actions/workflows/ci.yml/badge.svg)](https://github.com/netresearch/phpbu-docker/actions/workflows/ci.yml)
+[![Build Status](https://github.com/lufox-digital/phpbu-docker/actions/workflows/build.yml/badge.svg)](https://github.com/lufox-digital/phpbu-docker/actions/workflows/build.yml)
+[![Container Tests](https://github.com/lufox-digital/phpbu-docker/actions/workflows/test.yml/badge.svg)](https://github.com/lufox-digital/phpbu-docker/actions/workflows/test.yml)
+[![CI](https://github.com/lufox-digital/phpbu-docker/actions/workflows/ci.yml/badge.svg)](https://github.com/lufox-digital/phpbu-docker/actions/workflows/ci.yml)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/netresearch/phpbu-docker/badge)](https://securityscorecards.dev/viewer/?uri=github.com/netresearch/phpbu-docker)
 [![SLSA 3](https://slsa.dev/images/gh-badge-level3.svg)](https://slsa.dev)
 [![License: LGPL-3.0](https://img.shields.io/badge/License-LGPL--3.0-blue.svg)](https://opensource.org/licenses/LGPL-3.0)
@@ -395,7 +395,7 @@ The repository uses two version numbers:
 
 | Number | Example | What it counts | Where it appears |
 |--------|---------|----------------|------------------|
-| Image release | `v1.0.0` | Changes to the image: PHP, system packages, PHP dependencies, sync adapters, entrypoint | Git tag, [GitHub Releases](https://github.com/netresearch/phpbu-docker/releases) |
+| Image release | `v1.0.0` | Changes to the image: PHP, system packages, PHP dependencies, sync adapters, entrypoint | Git tag, [GitHub Releases](https://github.com/lufox-digital/phpbu-docker/releases) |
 | phpbu version | `6.0.33` | The phpbu release inside the image | Image tags (see above) |
 
 A push to `main` that changes `Dockerfile`, `app/` or `docker-bake.hcl` publishes the next image release automatically; commits typed `docs`, `ci`, `test` or `style` do not count. A breaking change raises the major version, a `feat` commit the minor version, and every other image change the patch version. Changes to CI or documentation publish no release, and neither does the weekly rebuild that only picks up Alpine package updates.
@@ -417,7 +417,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
 ```bash
 # Clone repository
-git clone https://github.com/netresearch/phpbu-docker.git
+git clone https://github.com/lufox-digital/phpbu-docker.git
 cd phpbu-docker
 
 # Install pre-commit hooks

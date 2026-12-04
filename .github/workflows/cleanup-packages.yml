@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Netresearch DTT GmbH
+# Copyright (c) 2026 Lufox Digital GmbH
 #
 # GHCR package retention — caller for the org-wide reusable in
 # netresearch/.github. The reusable is manifest-list aware: it walks every

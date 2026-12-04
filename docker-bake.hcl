@@ -74,8 +74,8 @@ target "minimal" {
   labels = {
     "org.opencontainers.image.title"       = "phpbu-docker"
     "org.opencontainers.image.description" = "PHP Backup Utility Docker Image (minimal)"
-    "org.opencontainers.image.vendor"      = "Netresearch DTT GmbH"
-    "org.opencontainers.image.source"      = "https://github.com/netresearch/phpbu-docker"
+    "org.opencontainers.image.vendor"      = "Lufox Digital GmbH"
+    "org.opencontainers.image.source"      = "https://github.com/lufox-digital/phpbu-docker"
     "org.opencontainers.image.licenses"    = "LGPL-3.0"
     "org.opencontainers.image.version"     = "${PHPBU_VERSION}"
     "org.opencontainers.image.variant"     = "minimal"
@@ -117,8 +117,8 @@ target "full" {
   labels = {
     "org.opencontainers.image.title"       = "phpbu-docker"
     "org.opencontainers.image.description" = "PHP Backup Utility Docker Image (full - all sync adapters)"
-    "org.opencontainers.image.vendor"      = "Netresearch DTT GmbH"
-    "org.opencontainers.image.source"      = "https://github.com/netresearch/phpbu-docker"
+    "org.opencontainers.image.vendor"      = "Lufox Digital GmbH"
+    "org.opencontainers.image.source"      = "https://github.com/lufox-digital/phpbu-docker"
     "org.opencontainers.image.licenses"    = "LGPL-3.0"
     "org.opencontainers.image.version"     = "${PHPBU_VERSION}"
     "org.opencontainers.image.variant"     = "full"

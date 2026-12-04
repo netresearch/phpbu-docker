@@ -54,7 +54,7 @@
       "pinDigests": true
     },
     {
-      "description": "First-party Netresearch reusable workflows: never digest-pin. Org policy is @main (or @vN once tagged releases exist). Distinct from third-party actions, which DO get SHA-pinned per supply-chain convention — different trust models.",
+      "description": "First-party Lufox reusable workflows: never digest-pin. Org policy is @main (or @vN once tagged releases exist). Distinct from third-party actions, which DO get SHA-pinned per supply-chain convention — different trust models.",
       "matchManagers": [
         "github-actions"
       ],

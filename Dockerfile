@@ -105,9 +105,9 @@ COPY app/php-hardening.ini /usr/local/etc/php/conf.d/99-hardening.ini
 # OCI image labels
 LABEL org.opencontainers.image.title="phpbu-docker" \
       org.opencontainers.image.description="PHP Backup Utility Docker Image (minimal)" \
-      org.opencontainers.image.vendor="Netresearch DTT GmbH" \
-      org.opencontainers.image.source="https://github.com/netresearch/phpbu-docker" \
-      org.opencontainers.image.documentation="https://github.com/netresearch/phpbu-docker#readme" \
+      org.opencontainers.image.vendor="Lufox Digital GmbH" \
+      org.opencontainers.image.source="https://github.com/lufox-digital/phpbu-docker" \
+      org.opencontainers.image.documentation="https://github.com/lufox-digital/phpbu-docker#readme" \
       org.opencontainers.image.licenses="LGPL-3.0" \
       org.opencontainers.image.base.name="docker.io/library/php:8.6-alpine" \
       org.opencontainers.image.variant="minimal"
@@ -146,9 +146,9 @@ COPY app/php-hardening.ini /usr/local/etc/php/conf.d/99-hardening.ini
 # OCI image labels
 LABEL org.opencontainers.image.title="phpbu-docker" \
       org.opencontainers.image.description="PHP Backup Utility Docker Image (full - all sync adapters)" \
-      org.opencontainers.image.vendor="Netresearch DTT GmbH" \
-      org.opencontainers.image.source="https://github.com/netresearch/phpbu-docker" \
-      org.opencontainers.image.documentation="https://github.com/netresearch/phpbu-docker#readme" \
+      org.opencontainers.image.vendor="Lufox Digital GmbH" \
+      org.opencontainers.image.source="https://github.com/lufox-digital/phpbu-docker" \
+      org.opencontainers.image.documentation="https://github.com/lufox-digital/phpbu-docker#readme" \
       org.opencontainers.image.licenses="LGPL-3.0" \
       org.opencontainers.image.base.name="docker.io/library/php:8.6-alpine" \
       org.opencontainers.image.variant="full"

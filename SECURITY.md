@@ -68,7 +68,7 @@ This project implements the following security practices:
 ```bash
 # Verify image signature
 cosign verify ghcr.io/lufox-digital/phpbu-docker:latest \
-  --certificate-identity-regexp "https://github.com/(netresearch|lufox-digital)/phpbu-docker" \
+  --certificate-identity-regexp "https://github.com/lufox-digital/phpbu-docker" \
   --certificate-oidc-issuer "https://token.actions.githubusercontent.com"
 
 # Download and verify SBOM

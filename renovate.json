@@ -59,7 +59,7 @@
         "github-actions"
       ],
       "matchPackagePatterns": [
-        "^(netresearch|lufox-digital)/"
+        "^lufox-digital/"
       ],
       "pinDigests": false
     },

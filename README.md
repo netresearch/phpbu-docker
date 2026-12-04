@@ -51,7 +51,7 @@ docker pull ghcr.io/lufox-digital/phpbu-docker:latest
 
 # Verify signature (optional but recommended)
 cosign verify ghcr.io/lufox-digital/phpbu-docker:latest \
-  --certificate-identity-regexp "https://github.com/(netresearch|lufox-digital)/phpbu-docker" \
+  --certificate-identity-regexp "https://github.com/lufox-digital/phpbu-docker" \
   --certificate-oidc-issuer "https://token.actions.githubusercontent.com"
 
 # Run a backup
@@ -344,7 +344,7 @@ docker compose run --rm phpbu --simulate --configuration=/config/backup.json
 ```bash
 # Verify signature
 cosign verify ghcr.io/lufox-digital/phpbu-docker:latest \
-  --certificate-identity-regexp "https://github.com/(netresearch|lufox-digital)/phpbu-docker" \
+  --certificate-identity-regexp "https://github.com/lufox-digital/phpbu-docker" \
   --certificate-oidc-issuer "https://token.actions.githubusercontent.com"
 
 # Download SBOM (in-image BuildKit attestation, one document per platform)
@@ -354,7 +354,7 @@ docker buildx imagetools inspect ghcr.io/lufox-digital/phpbu-docker:latest \
 # Verify provenance
 cosign verify-attestation ghcr.io/lufox-digital/phpbu-docker:latest \
   --type slsaprovenance \
-  --certificate-identity-regexp "https://github.com/(netresearch|lufox-digital)/phpbu-docker" \
+  --certificate-identity-regexp "https://github.com/lufox-digital/phpbu-docker" \
   --certificate-oidc-issuer "https://token.actions.githubusercontent.com"
 ```
 

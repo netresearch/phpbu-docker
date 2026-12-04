@@ -12,7 +12,7 @@ A clear and concise description of what the bug is.
 
 ## Steps to Reproduce
 
-1. Run `docker pull ghcr.io/lufox-digital/phpbu-docker:...`
+1. Run `docker pull ghcr.io/netresearch/phpbu-docker:...`
 2. Execute `docker run ...`
 3. See error
 
@@ -26,7 +26,7 @@ What actually happened.
 
 ## Environment
 
-- **Image tag**: `ghcr.io/lufox-digital/phpbu-docker:latest`
+- **Image tag**: `ghcr.io/netresearch/phpbu-docker:latest`
 - **Docker version**: `docker --version`
 - **Host OS**: e.g., Ubuntu 22.04, macOS 14
 - **Architecture**: amd64 / arm64
